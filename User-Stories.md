@@ -40,8 +40,8 @@
 ## Logged-in User
 ...As a logged in user, I would like to...
 
-### PokePages
-* Create a PokePage at /pokepages/new
+### PokePages /pokepages
+* Click a button to create a PokePage at /pokepages/new
   * Post/catch new Pokemon fusions
   * give those pokemon nicknames and bios/descriptions
 * View most recent PokePages at /pokepages
@@ -62,5 +62,6 @@
 ### Trainer Profiles
 * I can optionally choose a profile pic from pre-selected list
 * Create and edit my own bio
+* On my own profile page, have an option to add a new pokemon
 * View the the fusion pokemon caught on that trainer's profile at /trainers/:id
   * From my own list of pokemon, be able to click an edit or delete button for my pokepages
