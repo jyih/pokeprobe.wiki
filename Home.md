@@ -1,1 +1,1 @@
-Welcome to the pokeprobe wiki!
+Welcome to the PokéProbe wiki!
