@@ -15,3 +15,7 @@
 ### Comments
 * `POST /comment`
 * `DELETE /comment
+
+## FrontEnd Routes
+### Index route
+* `/`
