@@ -1,8 +1,9 @@
 # API Routes
-This web app uses the following API routes to dynamically update the page for a better user experience.
+This web app uses the following API routes to dynamically update the page.
 
 ## Root
-* `GET /`
+* Loads the web app
+  * `GET /`
 
 ## Users
 * `GET /users`
@@ -14,8 +15,9 @@ This web app uses the following API routes to dynamically update the page for a 
 ## PokéPages
 
 ## Comments
-* `POST /comment`
-* `DELETE /comment`
+* A logged in user can post and delete a comment with visible confirmation without causing a refresh/redirect.
+  * `POST /comment`
+  * `DELETE /comment`
 
 # FrontEnd Routes
 ## Index route
