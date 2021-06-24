@@ -5,7 +5,7 @@
 | username | string | not nullable
 | firstName | string | not nullable
 | lastName | string | not nullable
-| email | string | not nullable, unique, 
+| email | string | not nullable, unique
 | password | string | not nullable
 | bio | text | 
 
