@@ -5,7 +5,7 @@ PokéProbe by Dugon is a full-stack web application inspired by [Product Hunt](h
 ## [Feature List](https://github.com/jyih/pokeprobe/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP
 
-## User Stories and Acceptance Criteria
+## [User Stories and Acceptance Criteria](https://github.com/jyih/pokeprobe/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
 ## [Data Schema](https://github.com/jyih/pokeprobe/wiki/Data-Schema)
