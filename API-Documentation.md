@@ -7,7 +7,7 @@ This web app uses the following API routes to dynamically update the page.
 
 ## Users
 * `GET /api/users`
-* `GET /api//users/:id`
+* `GET /api/users/:id`
 * `POST /api/users/`
 
 ## Session
