@@ -17,7 +17,7 @@ This page displays the ___ most recent PokePages and their comments, as well as 
 * `DELETE /pokepages`
 
 ## `/pokepages`
-This page displays a form with which a logged in trainer can craft a new PokePage and have the ability to create a fused Pokémon, give it a name, and a bio, as well as a navigation bar with login/signup or logout buttons.
+This page displays a form with which a logged in trainer can craft a new PokePage and have the ability to create a fused Pokémon, give it a name, and a bio, as well as a navigation bar with a search bar, login/signup or logout buttons.
 * `POST /pokepages`
 
 ## `/pokepages/:id`
