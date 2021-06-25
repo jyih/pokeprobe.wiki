@@ -11,7 +11,7 @@ This page displays a signup form.
 * `POST /signup`
 
 ## `/`
-This page displays the 5 most recent PokePages and their comments, as well as a navigation bar with login/signup or logout buttons. Each PokePage has an update and delete button _if it belongs to the currently logged in user_. Logged in trainers can PokeLikes the PokePage on this page (bonus).
+This page displays the 10 most recent PokePages and their most recent comments, as well as a navigation bar with a search bar, login/signup or logout buttons. Each PokePage has an update and delete button _if it belongs to the currently logged in user_. Logged in trainers can PokeLikes the PokePage on this page (bonus).
 * `GET /`
 * `POST /pokepages`
 * `DELETE /pokepages`
