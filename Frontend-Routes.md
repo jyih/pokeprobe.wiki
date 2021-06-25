@@ -25,5 +25,3 @@ This page displays individual PokePages with associated Comments and PokeLikes(b
 * `GET /pokepages/:id`
 * `POST /pokepages/:id/comments`
 * `Delete /pokepages/:id/comments`
-
-(example) https://github.com/appacademy-starters/express-project-planning-example/wiki/Frontend-Routes
