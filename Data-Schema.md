@@ -42,3 +42,5 @@
 | content | text | not nullable
 | trainerId | integer | not nullable
 | pokePageId | integer | not nullable
+
+![data-schema](https://github.com/jyih/pokeprobe/blob/main/data-schema.png)
