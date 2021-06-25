@@ -1,9 +1,6 @@
 # API Routes
 This web app uses the following API routes to dynamically update the page.
 
-## Root
-* Loads the web app
-  * `GET /`
 
 ## Users/Trainers
 * `GET /api/trainers`
