@@ -4,7 +4,7 @@
 | column name | data type | constraints |
 | ------ | ------ | ------ |
 | id | serial | primary key
-| username | string | not nullable
+| username | string | not nullable, unique
 | firstName | string | not nullable
 | lastName | string | not nullable
 | email | string | not nullable, unique
