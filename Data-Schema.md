@@ -1,4 +1,4 @@
-![data-schema](https://github.com/jyih/pokeprobe/blob/main/data-schema.png)
+![data-schema](https://github.com/jyih/pokeprobe/blob/main/assets/references/data-schema.png)
 
 ## Trainers
 | column name | data type | constraints |
